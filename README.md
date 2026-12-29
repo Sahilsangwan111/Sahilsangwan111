@@ -1,73 +1,68 @@
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-AI-green)
-![Web Dev](https://img.shields.io/badge/Web%20Development-Frontend-orange)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-AI%2FML-FF6F00?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-Power%20BI%20%7C%20SQL-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Web Dev](https://img.shields.io/badge/Web%20Development-Frontend-009688?style=for-the-badge)
 
-# 👋 Hi, I'm Sahil
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=25&center=true&vCenter=true&width=500&lines=AI%2FML+Student;Machine+Learning+Enthusiast;Web+Developer;Data+analysts)
+# 👋 Hi, I'm Sahil Sangwan
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=25&center=true&vCenter=true&width=550&lines=B.Tech+CSE+(AI%2FML)+Student;Deep+Learning+Enthusiast;Data+Analyst;Web+Developer)
 
-🎓 4th Year CSE (AI/ML) Student
-💻 Passionate about Machine Learning & Web Development
-🚀 Building real-world projects in Cybersecurity & AI
+- 🎓 Final Year **B.Tech CSE (AI & ML)** Student @ **CRSSIET** (2023 – 2027)
+- 🧠 Focused on **Deep Learning**, Computer Vision & Machine Learning Pipelines
+- 📊 Skilled in Data Analytics, Interactive Dashboards & Modern Web Development
+- 🚀 Building real-world projects in **AI, Cybersecurity & Analytics**
 
 ---
 
 ## 🧠 Skills
 
-* Languages: Python, JavaScript
-* ML Libraries: Scikit-learn, Pandas, NumPy
-* Web: HTML, CSS, JS
-* Tools: Git, GitHub
+- **Deep Learning & AI:** ANN, CNN, RNN, LSTM, GRU, Transformers, Computer Vision
+- **Languages & Databases:** Python, SQL (MySQL), JavaScript, HTML, CSS
+- **ML & Data Libraries:** NumPy, Pandas, Seaborn, Matplotlib, Scikit-learn, PCA, SVD
+- **Data Analytics & BI:** Power BI, Microsoft Excel, EDA, Data Cleaning, Dashboard Development
+- **Frameworks & Backend:** FastAPI, Streamlit, React.js
+- **Tools & Platforms:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab, MySQL Workbench, Vercel, Netlify
 
 ---
 
 ## 🚀 Projects
 
-🔐 **Phishing Website Detection**
+🚗 **Driver + Road Context Fusion Risk System** *(Featured Deep Learning Project)*
+- Real-time driver drowsiness & road risk detection using CNN, LSTM, Transformers & EAR tracking
+- Integrated with a **FastAPI** backend and tiered audio alert system
 
-* Detects phishing websites using ML
-* Built using Python & ML models
+🔐 **[Phishing Website Detection](https://github.com/Sahilsangwan111/phishing-website-detection)**
+- Detects malicious phishing websites/URLs using supervised Machine Learning
+- Built with Python, Scikit-learn & Pandas
+
+📊 **[Power BI E-Commerce Dashboard](https://github.com/Sahilsangwan111/powerbi-ecommerce-dashboard)**
+- Interactive BI dashboard tracking sales, revenue trends & customer metrics
+- Built using Power BI & Microsoft Excel
+
+🚦 **Traffic Sign Recognition System**
+- Computer vision image classification model developed during AI/ML practical training
 
 📧 **Spam Email Detection**
+- Classifies emails as spam or not using NLP & ML techniques
 
-* Classifies emails as spam or not
-* Uses NLP techniques
-
-🌐 **Web Development Project**
-
-* Responsive UI with modern design
+🌐 **[Photo to PDF Maker](https://github.com/Sahilsangwan111/Photo-pdf-maker) & [Portfolio](https://github.com/Sahilsangwan111/sahil-portfolio)**
+- Lightweight browser-based image-to-PDF converter & responsive personal/business websites
 
 ---
 
 ## 📫 Connect with Me
 
-* LinkedIn: (www.linkedin.com/in/sahil-sangwan-735427358)
-* Email: (sahilsangwan89305@gmail.com)
+- LinkedIn: [linkedin.com/in/sahil-sangwan-735427358](https://www.linkedin.com/in/sahil-sangwan-735427358)
+- Email: [sahilsangwan89305@gmail.com](mailto:sahilsangwan89305@gmail.com)
+- GitHub: [github.com/Sahilsangwan111](https://github.com/Sahilsangwan111)
 
 ---
 
-
 ## 📊 GitHub Stats
 
-![Sahil's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sahilsangwan111&show_icons=true&theme=tokyonight)
+![Sahil's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sahilsangwan111&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilsangwan111&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sahilsangwan111&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Sahilsangwan111&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=Sahilsangwan111&theme=tokyonight&hide_border=true)
 
 ⭐ Always learning & building new things!
-
-
-<!--
-**Sahilsangwan111/Sahilsangwan111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
